@@ -1,0 +1,13 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"type": "ada",
+			"compound": [
+				"Build main - main.adb",
+				"Run main - main.adb"
+			],
+			"label": "ada: Build and run main - main.adb"
+		}
+	]
+}

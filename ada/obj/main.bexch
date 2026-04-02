@@ -1,0 +1,20 @@
+[GENERATED OBJECT FILE]
+b__main.o
+[PROJECT FILES]
+C:\Users\zoome\OneDrive - Auburn University\princ of program\ada\default.gpr
+20241119211404 9450f9016c08696ee5412702201792bc
+[BOUND OBJECT FILES]
+C:\Users\zoome\OneDrive - Auburn University\princ of program\ada\obj\assgn.o
+C:\Users\zoome\OneDrive - Auburn University\princ of program\ada\obj\main.o
+[GENERATED SOURCE FILES]
+b__main.ads
+b__main.adb
+b__main.ali
+[RESULTING OPTIONS]
+-LC:\Users\zoome\OneDrive - Auburn University\princ of program\ada\obj\
+-LC:\Users\zoome\OneDrive - Auburn University\princ of program\ada\obj\
+-LC:/gnat/2021/lib/gcc/x86_64-w64-mingw32/10.3.1/adalib/
+-static
+-static-libgcc
+C:/gnat/2021/lib/gcc/x86_64-w64-mingw32/10.3.1/adalib/libgnat.a
+-Wl,--stack=0x2000000

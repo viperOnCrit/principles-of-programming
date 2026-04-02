@@ -1,0 +1,1 @@
+( program program ( equalop = id x int 10 ) ( ifop if ( gt > id x int 0 ) ( thenop then ( print print id x ) ( equalop = id x ( minusop - id x int 1 ) ) ( print print id x ) endop end ) ) )

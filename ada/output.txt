@@ -1,0 +1,101 @@
+[Executed at: Fri Nov 22 13:52:30 PST 2024]
+
+==================================================
+Testing Init_Array.
+Init_Array initialized binary array.
+You earned 10 points for this test.
+
+Testing Reverse_Bin_Arr.
+Printing array before reversal ( 6002 ): 
+0001 0111 0111 0010 
+
+Passed Test 2. Earned 10 more points.
+Reversed array is: ( 20200 ): 
+0100 1110 1110 1000 
+
+Your score is now: 20
+
+Testing Int_To_Bin with the number: 55
+Result was: 1110 1100 0000 0000 
+
+
+Result should have been: 0000 0000 0011 0111 
+
+
+Did not pass test.
+
+Testing Bin_To_Int with the following array: ( 55 ): 
+0000 0000 0011 0111 
+
+Did not pass test.
+Function should have returned: 55
+Instead, function returned: 60416
+
+Testing overloaded + operator for INTEGER and BINARY_ARRAY
+Testing with INTEGER: 55 and BINARY_ARRAY ( 6002 ): 
+0001 0111 0111 0010 
+
+Did not pass test.
+Result should have been: 
+0001 0111 1010 1001 
+
+
+Result was: 
+1111 1000 1111 0010 
+
+
+
+Testing overloaded + operator for BINARY_ARRAY and BINARY_ARRAY
+Testing with BINARY_ARRAY ( 6002 ): 
+0001 0111 0111 0010 
+
+and BINARY_ARRAY ( 55 ): 
+0000 0000 0011 0111 
+
+Warning: Overflow in binary addition
+Did not pass test.
+Result should have been: 
+0001 0111 1010 1001 
+
+
+Result was: 
+0001 0111 0101 1100 
+
+
+
+Testing overloaded - operator for INTEGER and BINARY_ARRAY
+Testing with INTEGER: 54003 and BINARY_ARRAY ( 6057 ): 
+0001 0111 1010 1001 
+
+Did not pass test.
+Result should have been: 
+1011 1011 0100 1010 
+
+
+Result was: 
+1101 0000 1011 1100 
+
+
+
+Testing overloaded - operator for BINARY_ARRAY and BINARY_ARRAY
+Testing with BINARY_ARRAY: (47946 ): 
+1011 1011 0100 1010 
+
+and BINARY_ARRAY ( 6057 ): 
+0001 0111 1010 1001 
+
+Did not pass test.
+Result should have been: 
+1010 0011 1010 0001 
+
+
+Result was: 
+1101 0000 1100 0010 
+
+
+
+All tests are done.
+First 4 tests were worth 10 points each.
+Tests for operator Overloads were worth 15 points each.
+Your final score was: 
+20

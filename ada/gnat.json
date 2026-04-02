@@ -1,0 +1,5 @@
+{
+    "name": "MyAdaProject",
+    "sourceDirs": ["."],
+    "mainProgram": "main.adb"
+  }

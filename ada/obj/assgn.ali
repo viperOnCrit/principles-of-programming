@@ -1,0 +1,159 @@
+V "GNAT Lib v2021"
+A -gnatA
+A -mtune=generic
+A -march=x86-64
+P SS ZX
+
+RN
+RV NO_EXCEPTIONS
+RV NO_IO
+RV NO_STANDARD_STORAGE_POOLS
+RV NO_DEFAULT_INITIALIZATION
+RV NO_DYNAMIC_SIZED_OBJECTS
+RV NO_IMPLEMENTATION_PRAGMAS
+
+U assgn%b		assgn.adb		22b65e41 NE OO PK
+W ada%s			ada.ads			ada.ali
+W ada.numerics%s	a-numeri.ads		a-numeri.ali
+W ada.numerics.discrete_random%s
+Z ada.strings.text_buffers%s  a-sttebu.adb	a-sttebu.ali
+W ada.text_io%s		a-textio.adb		a-textio.ali
+W system%s		system.ads		system.ali
+Z system.img_int%s	s-imgint.ads		s-imgint.ali
+Z system.random_numbers%s  s-rannum.adb		s-rannum.ali
+
+U assgn%s		assgn.ads		294b8501 EE NE OO PK
+Z ada.strings.text_buffers%s  a-sttebu.adb	a-sttebu.ali
+
+D ada.ads		20210520051132 76789da1 ada%s
+D a-except.ads		20210520051128 946f3014 ada.exceptions%s
+D a-ioexce.ads		20210520051128 e4a01f64 ada.io_exceptions%s
+D a-numeri.ads		20210520051130 84bea7a3 ada.numerics%s
+D a-nudira.ads		20210520051130 5984dff3 ada.numerics.discrete_random%s
+D a-nudira.adb		20210520051130 0bfd6ec4 ada.numerics.discrete_random%b
+D a-stream.ads		20210520051130 119b8fb3 ada.streams%s
+D a-string.ads		20210520051130 90ac6797 ada.strings%s
+D a-sttebu.ads		20210520051130 18209c64 ada.strings.text_buffers%s
+D a-stuten.ads		20210520051130 808c40ad ada.strings.utf_encoding%s
+D a-tags.ads		20210520051130 9eaa38c6 ada.tags%s
+D a-textio.ads		20210520051130 aef4d56d ada.text_io%s
+D a-unccon.ads		20210520051130 0e9b276f ada.unchecked_conversion%s
+D assgn.ads		20241119190540 294b8501 assgn%s
+D assgn.adb		20241122222118 fc8dd1de assgn%b
+D interfac.ads		20210520051132 edec285f interfaces%s
+D i-cstrea.ads		20210520051132 e53d8b8e interfaces.c_streams%s
+D system.ads		20210520051136 2ffa5114 system%s
+D s-crtl.ads		20210520051132 0ebbdb71 system.crtl%s
+D s-exctab.ads		20210520051132 54135002 system.exception_table%s
+D s-ficobl.ads		20210520051132 078245e4 system.file_control_block%s
+D s-imagei.ads		20210520051134 0d3f86a7 system.image_i%s
+D s-imageu.ads		20210520051134 525c30c6 system.image_u%s
+D s-imgint.ads		20210520051134 bdb6f5ec system.img_int%s
+D s-imguns.ads		20210520051134 0e4da2ac system.img_uns%s
+D s-parame.ads		20210520051134 4752c4cb system.parameters%s
+D s-putima.ads		20210520051134 4e095881 system.put_images%s
+D s-rannum.ads		20210520051134 c3978523 system.random_numbers%s
+D s-rannum.adb		20210520051134 2631917b system.random_numbers%b
+D s-ransee.ads		20210520051134 01a57b33 system.random_seed%s
+D s-secsta.ads		20210520051134 9b3ab94b system.secondary_stack%s
+D s-soflin.ads		20210520051134 a7318a92 system.soft_links%s
+D s-stache.ads		20210520051134 a37c21ec system.stack_checking%s
+D s-stalib.ads		20210520051134 472fbca8 system.standard_library%s
+D s-stoele.ads		20210520051134 2dc34a04 system.storage_elements%s
+D s-stoele.adb		20210520051134 ed88f8fb system.storage_elements%b
+D s-traent.ads		20210520051134 26a8d361 system.traceback_entries%s
+D s-unstyp.ads		20210520051134 2b077493 system.unsigned_types%s
+D s-valuns.ads		20210520051134 dac7b45d system.val_uns%s
+D s-valueu.ads		20210520051134 7b8fccf5 system.value_u%s
+D s-wchcon.ads		20210520051136 1b7d22d2 system.wch_con%s
+D unchconv.ads		20210520051136 ca2f9e18 unchecked_conversion%s
+G a e
+G c Z s b [init_array assgn 7 14 none]
+G c Z s b [reverse_bin_arr assgn 10 14 none]
+G c Z s b [print_bin_arr assgn 13 14 none]
+G c Z s b [int_to_bin assgn 16 13 none]
+G c Z s b [bin_to_int assgn 19 13 none]
+G c Z s b [Oadd assgn 22 13 none]
+G c Z s b [Oadd assgn 25 13 none]
+G c Z s b [Osubtract assgn 29 13 none]
+G c Z s b [Osubtract assgn 32 13 none]
+G c Z s s [Tbinary_arrayBIP assgn 4 4 none]
+G c Z b b [random assgn__rand 52 13 5_4]
+G c Z b b [random assgn__rand 54 13 5_4]
+G c Z b b [reset assgn__rand 60 14 5_4]
+G c Z b b [reset assgn__rand 61 14 5_4]
+G c Z b b [save assgn__rand 67 14 5_4]
+G c Z b b [reset assgn__rand 68 14 5_4]
+G c Z b b [image assgn__rand 72 13 5_4]
+G c Z b b [value assgn__rand 73 13 5_4]
+X 1 ada.ads
+16K9*Ada 20e8 15|1r6 1r23 2r6 5r24
+X 4 a-numeri.ads
+16K13*Numerics 35e17 15|2r10 5r28
+X 5 a-nudira.ads
+44k22*Discrete_Random 81e33 15|2w19 5r37
+50R9*Generator<28|65R9> 15|7r12[5]
+52V13 Random{integer} 15|11s20[5]
+X 6 a-nudira.adb
+53V16 Random[28|86]{integer} 29|402b13[15|5]
+65V16 Random[28|86]{integer} 29|402b13[15|5]
+X 12 a-textio.ads
+58K13*Text_IO 725e16 15|1w10 1r27
+262U14*New_Line 15|33s4
+463U14*Put 15|31s7
+X 14 assgn.ads
+1K9*Assgn 34l5 34e10 15|4b14 90l5 90t10
+2I12*HALF_INT{integer}
+3I12*BINARY_NUMBER{integer} 4r41 15|8r8 18r11
+4A9*BINARY_ARRAY(3I12)<integer> 7r38 10r44 13r38 16r49 19r34 22r35 22r56
+. 26r29 26r50 29r35 29r56 33r29 33r50 15|6r35 17r41 28r35 36r47 37r10 48r31
+. 50r18 59r24 59r49 59r70 60r13 66r45 66r66 67r13 73r32 73r53 74r13 80r45
+. 80r66 81r13
+7U14*Init_Array 7=26 15|6b11 14l5 14t15
+7a26 Arr{4A9} 15|6b23 10r13 12m7
+10U14*Reverse_Bin_Arr 10=31 15|17b11 25l5 25t20 44s4 52s1
+10a31 Arr{4A9} 15|17b28 20r10 20r23 20r36 21r12 22m4 22r14 22r18 22r34 23m4
+. 23r8 23r24
+13U14*Print_Bin_Arr 13>29 15|28b11 34l5 34t18
+13a29 Arr{4A9} 15|28b26 30r21 31r25
+16V13*Int_To_Bin{4A9} 16>24 15|36b10 46l5 46t15 62s14 69s14 76s14 83s14
+16i24 Num{integer} 15|36b22 38r26
+19V13*Bin_To_Int{integer} 19>25 15|48b10 57l5 57t15 62s25 62s44 76s25 76s44
+19a25 Arr{4A9} 15|48b22 50r34
+22V14*"+"{4A9} 22>18 22>24 15|59b11 64l6 64t8 69s31
+22a18 Left{4A9} 15|59b15 62r36
+22a24 Right{4A9} 15|59b38 62r55
+25V14*"+"{4A9} 25>18 26>18 15|66b11 71l6 71t8
+25i18 Left{integer} 15|66b15 69r25
+26a18 Right{4A9} 15|66b34 69r33
+29V14*"-"{4A9} 29>18 29>24 15|73b11 78l6 78t8 83s31
+29a18 Left{4A9} 15|73b15 76r36
+29a24 Right{4A9} 15|73b21 76r55
+32V14*"-"{4A9} 32>18 33>18 15|80b11 85l6 85t8
+32i18 Left{integer} 15|80b15 83r25
+33a18 Right{4A9} 15|80b34 83r33
+X 15 assgn.adb
+5K12 Rand[5|44] 7r7 11r15
+7r1 Gen{5|50R9[5]} 11r27
+8i1 temp{14|3I12} 11m7 12r17
+10i8 I{integer} 12r11
+18i4 Temp{14|3I12} 21m4 23r39
+20i5 I{integer} 21r16 22r8 22r30 23r20
+30i8 I{integer} 31r29
+37a4 Arr{14|4A9} 40r13 41m7 44m20 44r20 45r11
+38i4 Temp_Num{integer} 41r17 42m7 42r19
+40i8 I{integer} 41r11
+49i4 Num{integer} 54m7 54r14 56r11
+50a4 reversedArr{14|4A9} 52m17 52r17 53r13 54r20
+53i8 I{integer} 54r32 54r44
+60a4 Result{14|4A9} 62m4 63r11
+67a4 Result{14|4A9} 69m4 70r11
+74a4 result{14|4A9} 76m4 77r11
+81a4 Result{14|4A9} 83m4 84r11
+X 16 interfac.ads
+79M9*Unsigned_32
+82M9*Unsigned_64
+X 28 s-rannum.ads
+77V13*Random{16|79M9} 29|224i21
+78V13*Random{16|82M9} 29|224i21
+
